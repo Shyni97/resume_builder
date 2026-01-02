@@ -24,4 +24,4 @@ Users can generate professional resumes automatically using AI and customize the
 Actively under development with regular GitHub commits.
 
 ## Demo
-A live demo will be available here once deployed: [Add Link After Deployment]
+A live demo will be available here once deployed!
